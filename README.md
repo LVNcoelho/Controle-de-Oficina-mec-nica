@@ -20,11 +20,6 @@ Aplicação Java voltada para a automação e controle do fluxo de atendimento e
 
 ## ⚙️ Compilação e Execução
 
-Para compilar e executar o projeto via terminal:
-
-```bash
-# Compilar todas as classes respeitando a hierarquia de pacotes
-javac modelo/*.java controle/Principal.java
 
 # Executar a classe principal
 java controle.Principal
